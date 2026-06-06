@@ -25,6 +25,7 @@ yarn start
 
 ## Endpoints
 
-| Method | Path         | Description      |
-|--------|--------------|------------------|
-| GET    | `/api/health` | Health check    |
+| Method | Path            | Description        |
+|--------|-----------------|--------------------|
+| GET    | `/api/movies`   | List all movies    |
+| GET    | `/api/movies/:id` | Get a single movie |
